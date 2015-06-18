@@ -1,6 +1,6 @@
 # LIMO application and modules<a name="top"/>
 ## Structure of LIMO
-The LIMO application contains of three layers. In Fig1 you can see layers and the hirachice of the layers.
+The LIMO application consists of three layers. In Fig1 you can see layers and the hierarchy of the layers.
 ```
 View and Functionality(VFL)
           ↓
@@ -10,7 +10,7 @@ View and Functionality(VFL)
 ```
 Fig1: LIMO layers
 
-The lowest layer is the Database access layer(DAL). It provides DAOs which provides access methods like select, delete, add and update entries.
+The lowest layer is the Database access layer(DAL). It provides DAOs which provide access methods like select, delete, add and update entries.
 
 In Figure 1 you can see that the Service layer is on top of the Database access layer. It is responsible for the communication between Database access layer and the view and functionality layer.
 All request form the view to acces the database are handled by a Service implementation. For each DAO there is a service class.
