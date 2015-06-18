@@ -1,6 +1,6 @@
 # Build LIMO 
 ##Prequisites
-The LIMO system requires the following software to be installed on your system:
+The LIMO application requires the following software to be installed on your system:
 - Maven
 - Netbeans 8.*
 - JDK 7.*
