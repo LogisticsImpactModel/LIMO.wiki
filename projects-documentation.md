@@ -4,7 +4,7 @@
 - [Structure of LIMO](#structure)
 - [LIMO projects](#projects)
 
--[LIMO-parent](#parent)
+- [LIMO-parent](#parent)
 - [LIMO-branding](#branding)
 - [LIMO-app](#app)
 - [LIMO-API](#API)
@@ -46,6 +46,9 @@ These modules are:
 - [LIMO-simulation](#simulation)
 - [LIMO-externalTrader](#externalTrader)
 
+Fig.2 describes which projects are available in LIMO. Moreover, it describes the dependencies of the projects.
+![Project Diagrams](http://limo.fontysvenlo.org/graphics/modules.png)
+Fig.2: Project Diagrams
 ##<a name="parent">LIMO-parent</a>
 The parent projects is a Maven POM Project. That means it contains only a POM file which provides all information of the project. Beyond that, it define all child projects as modules. With that all modules can be build by building the child projects.
 
