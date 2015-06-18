@@ -1,4 +1,4 @@
 # Welcome to LIMO
 ![LIMO logo](http://limo.fontysvenlo.org/graphics/LIMO.png)
 
-The LIMO application is developed by students of Fontys University of Applied Sciences Venlo in the Netherlands. The business informatics and software engineering students do a project of half a year in the seventh semester, which is called SoFa (Software Factory). 
+The LIMO application is developed by students of Fontys University of Applied Sciences Venlo in the Netherlands. The business informatics and software engineering students do a project of half a year in the seventh semester, which is called SoFa (Software Factory). The project prepares the students for their professional carreer and for that the project has a customer. For the LIMO project the customer was TNO which requested an application to visualise and compare supply chain. For more information check the website [http://limo.fontysvenlo.org](LIMO website).
