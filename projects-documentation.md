@@ -70,24 +70,23 @@ Beyond that, it contains a class which handles the creation and closing of a dat
 
 [Go back to top](#top)
 ##<a name="view">LIMO-view</a>
-The View project and the Simulation project are the implementation of the View and Functionality Layer. It contains Netbeans specific GUI implementation like Wizard. Additonaly, it provides most parts of the functionality of LIMO. With this project new hubs, legs, supply chain etc. can be created and displayed in a GUI.
+The View project and the Simulation project are the implementation of the View and Functionality Layer. It contains Netbeans Platform specific GUI implementations like Wizards. Additonaly, it provides most parts of the functionality of LIMO. With this project new hubs, legs, supply chain etc. can be created and displayed in the GUI.
 
 [Go back to top](#top)
 ##<a name="dependencyWrapper">LIMO-dependencyWrapper</a>
-The dependencyWrapper is used to share the same jar file for dependencies between modules. If you add a dependency to two modules directly, Maven will add a jar for the dependecy to each module. This can cause problems when sharing objects between modules that are manipulated at runtime, as is done by OrientDB. To be able to share a dependency, its packages need to be declared public in the POM file.
+The dependencyWrapper is used to share the same jar files for dependencies between modules. If you add a dependency to two modules directly, Maven will add a jar for the dependecy to each module. This can cause problems when sharing objects between modules that are manipulated at runtime, as is done by OrientDB. To be able to share a dependency, it's packages need to be declared public in the POM file.
 
 [Go back to top](#top)
 ##<a name="domain">LIMO-domain</a>
-The domain projects contains all domain specific objects from the LIMO application. These objects are used to create a supply chain.
-For example there are implementations for Hub, different Legs, distrubution possibilities,etc. 
+The domain project contains all domain specific objects from the LIMO application. These objects are used to create a supply chain. For example there are implementations for Hub, different Legs, distrubution possibilities, etc. 
 
 [Go back to top](#top)
 ##<a name="service">LIMO-service</a>
-The service projects is the implementation of the Service Layer. All classes are implementation of the service interface which were defined in the API project. 
+The service project is the implementation of the Service Layer. All classes are implementations of the service interface which were defined in the API project. 
 
 [Go back to top](#top)
 ##<a name="simulation">LIMO-simulation</a>
-The simulation project is the scecond part of the GUI and Functionality Layer implementation. In the project the simulation of one or more supplied changes is implemented.
+The simulation project is the scecond part of the GUI and Functionality Layer. In this project the simulation of one or more supplied changes is implemented.
 
 [Go back to top](#top)
 ##<a name="externalTrader">LIMO-externalTrader</a>
