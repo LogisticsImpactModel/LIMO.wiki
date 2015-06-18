@@ -2,9 +2,11 @@
 ## Table of Content
 1. [Prequisites](#prequisite)
 2. [Build](#build)
+
 * [Build complete LIMO Application](#complete)
 * [Build projects](#project)
 * [Start Application](#start)
+
 ## <a name="prequisite">1. Prequisites</a>
 The LIMO application requires the following software to be installed on your system:
 - Maven
