@@ -1,3 +1,3 @@
 # Welcome to LIMO
 
-http://limo.fontysvenlo.org/graphics/LIMO.png
+![LIMO logo](http://limo.fontysvenlo.org/graphics/LIMO.png)
