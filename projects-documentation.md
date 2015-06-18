@@ -94,4 +94,5 @@ The simulation project is the scecond part of the GUI and Functionality Layer. I
 [Go back to top](#top)
 ##<a name="externalTrader">LIMO-externalTrader</a>
 The external project contains a CSV and a JSON exporter implementation. Moreover, it contains a JSON importer implementation. 
+
 [Go back to top](#top)
